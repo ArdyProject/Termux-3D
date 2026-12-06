@@ -1,0 +1,6 @@
+{
+  "name": "Termux Office 3D",
+  "description": "Split-screen Termux CLI terminal with a live 3D office that visualizes active shell jobs and idle states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
